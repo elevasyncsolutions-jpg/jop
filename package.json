@@ -1,0 +1,1 @@
+{"name":"solana-dream-engine-v10-independent-alpha","version":"10.0.0","type":"module","scripts":{"start":"node server.js"},"dependencies":{"@solana/web3.js":"^1.98.4","bs58":"^6.0.0","express":"^4.19.2","cors":"^2.8.5","dotenv":"^16.4.5"},"engines":{"node":">=20"}}
